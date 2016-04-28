@@ -1,7 +1,7 @@
 The WebCore GILT support library makes use of a number of industry standards.
 
 
-## Langauge Tags
+## Language Tags
 
 User preference as to desired language, region, timezone, currency, and any region format customizations are encoded either as an [IETF BCP-47 Language Tag](https://tools.ietf.org/html/bcp47) with [Unicode Extensions](http://www.rfc-editor.org/rfc/rfc6067.txt) or in a basic compound type (JSON object, Python dictionary, etc.) with the language tag fields split apart and named. It is only recommended to use the split form for storage in situations where querying on individual fields is required, otherwise storage is as simple as a single string.
 
