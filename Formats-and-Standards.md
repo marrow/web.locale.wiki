@@ -16,6 +16,7 @@ The following features will be / are supported:
   * Measurement System (`metric`, `uksystem`, `ussystem`) defaulting to the region default.
   * Hour Cycle (`h12`, `h24`) defaulting to the region default.
   * Currency (`CAD`, `USD`, etc.) defaulting to region primary currency if possible.
+  * Timezone — use a reference document for these.
 
 Example language tags might include:
 
